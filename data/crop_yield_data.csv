@@ -1,0 +1,111 @@
+state,year,crop_yield_t_per_ha
+Punjab,2015,2.848
+Punjab,2016,2.222
+Punjab,2017,2.941
+Punjab,2018,2.548
+Punjab,2019,2.247
+Punjab,2020,2.771
+Punjab,2021,2.922
+Punjab,2022,2.275
+Punjab,2023,2.541
+Punjab,2024,1.841
+Punjab,2025,2.052
+Haryana,2015,3.871
+Haryana,2016,3.93
+Haryana,2017,3.914
+Haryana,2018,3.865
+Haryana,2019,4.559
+Haryana,2020,3.383
+Haryana,2021,4.169
+Haryana,2022,4.39
+Haryana,2023,4.024
+Haryana,2024,3.813
+Haryana,2025,4.27
+Maharashtra,2015,3.107
+Maharashtra,2016,3.033
+Maharashtra,2017,3.214
+Maharashtra,2018,3.127
+Maharashtra,2019,3.143
+Maharashtra,2020,3.167
+Maharashtra,2021,3.226
+Maharashtra,2022,2.805
+Maharashtra,2023,3.194
+Maharashtra,2024,2.954
+Maharashtra,2025,3.38
+Karnataka,2015,2.577
+Karnataka,2016,3.205
+Karnataka,2017,2.64
+Karnataka,2018,2.732
+Karnataka,2019,2.294
+Karnataka,2020,2.628
+Karnataka,2021,2.784
+Karnataka,2022,2.458
+Karnataka,2023,2.3
+Karnataka,2024,2.589
+Karnataka,2025,2.734
+West Bengal,2015,2.145
+West Bengal,2016,1.725
+West Bengal,2017,1.943
+West Bengal,2018,2.505
+West Bengal,2019,2.51
+West Bengal,2020,2.286
+West Bengal,2021,2.137
+West Bengal,2022,2.114
+West Bengal,2023,1.839
+West Bengal,2024,2.03
+West Bengal,2025,2.393
+Bihar,2015,2.204
+Bihar,2016,2.296
+Bihar,2017,1.958
+Bihar,2018,2.401
+Bihar,2019,1.944
+Bihar,2020,1.974
+Bihar,2021,2.023
+Bihar,2022,1.937
+Bihar,2023,1.344
+Bihar,2024,1.96
+Bihar,2025,1.994
+Rajasthan,2015,3.604
+Rajasthan,2016,3.779
+Rajasthan,2017,3.727
+Rajasthan,2018,4.235
+Rajasthan,2019,3.842
+Rajasthan,2020,3.59
+Rajasthan,2021,3.826
+Rajasthan,2022,3.473
+Rajasthan,2023,3.631
+Rajasthan,2024,4.058
+Rajasthan,2025,3.351
+Tamil Nadu,2015,3.723
+Tamil Nadu,2016,3.651
+Tamil Nadu,2017,3.559
+Tamil Nadu,2018,3.477
+Tamil Nadu,2019,4.001
+Tamil Nadu,2020,4.205
+Tamil Nadu,2021,4.068
+Tamil Nadu,2022,3.964
+Tamil Nadu,2023,3.968
+Tamil Nadu,2024,4.552
+Tamil Nadu,2025,4.354
+Kerala,2015,3.025
+Kerala,2016,3.584
+Kerala,2017,2.897
+Kerala,2018,2.67
+Kerala,2019,2.993
+Kerala,2020,3.084
+Kerala,2021,2.309
+Kerala,2022,2.556
+Kerala,2023,3.021
+Kerala,2024,2.596
+Kerala,2025,2.811
+Assam,2015,3.152
+Assam,2016,3.225
+Assam,2017,3.559
+Assam,2018,3.226
+Assam,2019,3.284
+Assam,2020,2.973
+Assam,2021,3.652
+Assam,2022,3.663
+Assam,2023,3.71
+Assam,2024,3.08
+Assam,2025,3.752
